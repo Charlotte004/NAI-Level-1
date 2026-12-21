@@ -4,6 +4,17 @@
 
 그리려는 장면을 한글로 적고, 영어 태그를 다듬어 NovelAI로 보내는 **비공식 한국어 앱**입니다. Windows와 Android에서 사용할 수 있습니다. 이미지 생성에는 본인의 NovelAI 계정과 생성 권한이 필요합니다.
 
+## v1.6.0 다운로드
+
+| 사용 기기 | 설치하기 |
+| --- | --- |
+| Windows 10·11 64비트 | [Windows 설치 파일 받기 (.exe)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.0-Setup.exe) |
+| Android 8 이상 | [Android 설치 파일 받기 (.apk)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.0-Android.apk) |
+
+[다운로드 폴더](downloads) · [파일 검증값](downloads/SHA256.txt) · [이미지로 보는 사용법](docs/Features.pdf)
+
+Windows 버전은 코드 서명이 없어 게시자 경고가 표시될 수 있습니다. Android에서 업데이트할 때는 기존 앱을 지우지 마세요. 새 버전 설치 전에는 중요한 작업을 먼저 백업하세요.
+
 ## 처음이라면
 
 **설명 → 태그 → 예시 넣기**를 눌러 보세요. 한글 문장에서 찾은 인물과 배경이 어느 칸에 들어가는지 확인할 수 있습니다. 기본 태그 편집과 사전 변환은 계정을 연결하지 않아도 됩니다.

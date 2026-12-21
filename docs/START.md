@@ -2,7 +2,7 @@
 
 ## 설치 파일 고르기
 
-[GitHub Releases](https://github.com/Charlotte004/NAI-Level-1/releases)에서 버전의 **Assets**를 펼쳐 기기에 맞는 파일을 고르세요. GitHub가 자동으로 표시하는 Source code 압축 파일에는 설치 프로그램이 들어 있지 않습니다.
+[다운로드 표](../README.md#v160-다운로드)에서 기기에 맞는 파일을 고르세요. 파일 미리보기가 열린 경우 **Download raw file**을 누르세요. 파일 검증값은 [다운로드 폴더](../downloads/SHA256.txt)에 있습니다.
 
 | 기기 | 고르는 파일 | 설치 전에 확인하세요 |
 | --- | --- | --- |
