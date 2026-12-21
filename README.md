@@ -4,6 +4,8 @@
 
 그리려는 장면을 한글로 적고, 영어 태그를 다듬어 NovelAI로 보내는 **비공식 한국어 앱**입니다. Windows와 Android에서 사용할 수 있습니다. 이미지 생성에는 본인의 NovelAI 계정과 생성 권한이 필요합니다.
 
+**[커뮤니티 소개글과 기능 이미지 보기](community/README.md)** · [소개글과 홍보 이미지 10장 받기 (ZIP)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/community/NAI-Level-1-Community.zip)
+
 ## v1.6.0 다운로드
 
 | 사용 기기 | 설치하기 |
