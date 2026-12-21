@@ -1,2 +1,4 @@
-499b3918b2d012ef1ca4b1adfd3238cee45e2770e16687be053f7d2fdc6f068b  NAI-Level-1-v1.6.0-Setup.exe
+fabf55fe927f164d735a97488adb986162adbe24a54961541b222b9784ca0ffe  NAI-Level-1-v1.6.1-Setup.exe
+117ec953d490cb35121d098a5a47bd23d2c3713120419474aeed56cd632156ec  NAI-Level-1-v1.6.1-Android.apk
 2814b73188ac782fa20061cf32b4425e600f77eaad5db08746ca44a0280becf3  NAI-Level-1-v1.6.0-Android.apk
+499b3918b2d012ef1ca4b1adfd3238cee45e2770e16687be053f7d2fdc6f068b  NAI-Level-1-v1.6.0-Setup.exe

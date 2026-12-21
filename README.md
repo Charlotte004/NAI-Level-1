@@ -6,16 +6,26 @@
 
 **[커뮤니티 소개글과 기능 이미지 보기](community/README.md)** · [소개글과 홍보 이미지 10장 받기 (ZIP)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/community/NAI-Level-1-Community.zip)
 
-## v1.6.0 다운로드
+## v1.6.1 다운로드
 
 | 사용 기기 | 설치하기 |
 | --- | --- |
-| Windows 10·11 64비트 | [Windows 설치 파일 받기 (.exe)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.0-Setup.exe) |
-| Android 8 이상 | [Android 설치 파일 받기 (.apk)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.0-Android.apk) |
+| Windows 10·11 64비트 | [Windows 설치 파일 받기 (.exe)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.1-Setup.exe) |
+| Android 8 이상 | [Android 설치 파일 받기 (.apk)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.1-Android.apk) |
 
 [다운로드 폴더](downloads) · [파일 검증값](downloads/SHA256.txt) · [이미지로 보는 사용법](docs/Features.pdf)
 
 Windows 버전은 코드 서명이 없어 게시자 경고가 표시될 수 있습니다. Android에서 업데이트할 때는 기존 앱을 지우지 마세요. 새 버전 설치 전에는 중요한 작업을 먼저 백업하세요.
+
+## 만화 장면을 한글로 쓰기
+
+**설명 → 태그 → 만화**에서 ‘달리는 도중 넘어진다’라고 쓰면 ‘The character falls over while running.’으로 바뀝니다. 모르는 표현이 있어도 번역할 수 있는 문장을 먼저 보여 줍니다. [컷별 입력 예시와 수정 방법](docs/START.md#만화-장면-번역)
+
+## 새 버전 소식 받기
+
+1.6.0 이하를 쓰고 있다면 위의 설치 파일로 한 번 직접 업데이트하세요. 1.6.1부터는 보관함을 열면 하루 한 번 GitHub에서 정식 버전을 확인합니다. 새 버전이 나오면 상단 환경 설정 아이콘에 점이 표시됩니다.
+
+**환경 설정 → 앱 업데이트**에서 바로 확인하거나, 한 버전의 알림만 건너뛰거나, 자동 확인을 끌 수 있습니다. 설치는 **배포 페이지**에서 직접 시작하세요. [업데이트 방법과 개인정보 안내](docs/START.md#앱-업데이트)
 
 ## 처음이라면
 

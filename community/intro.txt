@@ -99,6 +99,8 @@ https://github.com/Charlotte004/NAI-Level-1/blob/main/docs/Features.pdf
 - 모바일 한 손 조작 모드
 - Google Drive를 통한 암호화 백업 이동
 - 중복 생성 요청 방지 및 오류 발생 시 대기
+- 만화 장면의 이어지는 동작 번역과 미인식 표현 확인
+- 새 버전 알림과 수동 확인 (환경 설정 → 앱 업데이트)
 
 ■ 개인정보 보호
 
@@ -109,13 +111,13 @@ https://github.com/Charlotte004/NAI-Level-1/blob/main/docs/Features.pdf
 NAI Level 1 다운로드 및 사용 설명서
 https://github.com/Charlotte004/NAI-Level-1
 
-v1.6.0 배포 안내
-https://github.com/Charlotte004/NAI-Level-1/releases/tag/v1.6.0
+v1.6.1 배포 안내
+https://github.com/Charlotte004/NAI-Level-1/releases/tag/v1.6.1
 
 - Windows 10·11 64비트 설치 파일
-https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.0-Setup.exe
+https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.1-Setup.exe
 - Android 8 이상 설치 파일
-https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.0-Android.apk
+https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.1-Android.apk
 
 ■ 사용 전 확인 사항
 
