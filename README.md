@@ -6,16 +6,25 @@
 
 **[커뮤니티 소개글과 기능 이미지 보기](community/README.md)** · [소개글과 홍보 이미지 10장 받기 (ZIP)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/community/NAI-Level-1-Community.zip)
 
-## v1.6.1 다운로드
+## v1.6.2 다운로드
 
 | 사용 기기 | 설치하기 |
 | --- | --- |
-| Windows 10·11 64비트 | [Windows 설치 파일 받기 (.exe)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.1-Setup.exe) |
-| Android 8 이상 | [Android 설치 파일 받기 (.apk)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.1-Android.apk) |
+| Windows 10·11 64비트 | [Windows 설치 파일 받기 (.exe)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.2-Setup.exe) |
+| Android 8 이상 | [Android 설치 파일 받기 (.apk)](https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.2-Android.apk) |
 
 [다운로드 폴더](downloads) · [파일 검증값](downloads/SHA256.txt) · [이미지로 보는 사용법](docs/Features.pdf)
 
 Windows 버전은 코드 서명이 없어 게시자 경고가 표시될 수 있습니다. Android에서 업데이트할 때는 기존 앱을 지우지 마세요. 새 버전 설치 전에는 중요한 작업을 먼저 백업하세요.
+
+## 1.6.2에서 달라진 점
+
+- **캐릭터 도감 → 직접 작성**에서 새 인물을 만들어 도감에만 저장하세요. **칸에서 등록**으로 현재 내용도 가져올 수 있습니다.
+- **내 태그 유지**를 켜고 불러오면 기존에 직접 쓴 태그가 남습니다. 민트색 밑줄은 도감 태그입니다. 숫자를 누르면 두 출처를 나눠 볼 수 있습니다. **도감만 지우기**는 해당 칸, **도감 태그만 지우기**는 모든 캐릭터에 적용됩니다.
+- **캐릭터 배치**는 처음에는 기존 방식입니다. **세로**를 고르면 캐릭터와 의상을 좌우에 붙이고, **가로**를 고르면 옆으로 이어지는 카드에 의상을 붙입니다.
+- **전체 비우기**로 일반과 네거티브에서 잠금이 풀린 칸을 비웁니다. 새로 입력하기 전에 **되돌리기**로 복원하세요.
+- 창모드에서 두 프롬프트의 너비를 **7:3** 등으로 바꾸고 스크롤을 **칸별** 또는 **전체**로 전환할 수 있습니다.
+- **계정 연결 → GPT → 저장하고 연결**로 입력한 OpenAI API 키를 확인하고 현재 `.env`에 저장합니다. API 요금은 ChatGPT 구독과 별도입니다. 일반 `.env`에는 키가 평문으로 기록되므로 다른 사람과 공유하지 마세요.
 
 ## 만화 장면을 한글로 쓰기
 
