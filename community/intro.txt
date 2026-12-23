@@ -2,7 +2,7 @@
 
 안녕하세요!
 
-1.6.2에서는 캐릭터 도감에 새 인물을 바로 작성할 수 있어요. 도감에서 불러온 태그만 골라 지우면 직접 입력한 내용은 남습니다. 여러 캐릭터를 옆으로 펼치거나 캐릭터와 의상을 7:3으로 맞춰 보세요. 도감 작성 창과 프롬프트 창도 원하는 폭으로 조절할 수 있습니다.
+1.7.8에서는 다음 그림을 생성하는 동안에도 지금 보고 있는 그림을 확대해서 볼 수 있어요. 환경 설정에서 새 이미지 자동 전환을 끄면 새 그림이 도착했을 때 직접 한 장씩 열 수 있습니다. 캐릭터마다 포즈와 여러 의상을 저장하고, 갤러리에서 사진을 날짜별로 옮기거나 가로·세로로 이어 붙여 보세요.
 
 GPT 탭에서 OpenAI API 키를 확인하고 기존 환경 파일에 저장할 수 있어요. 번역 요청은 별도 API 요금이 발생할 수 있습니다. 키가 들어 있는 파일은 공유하지 마세요.
 
@@ -15,8 +15,8 @@ NovelAI를 사용하다 보면 머릿속에는 그리고 싶은 그림이 있는
 설치 파일과 사용법
 https://github.com/Charlotte004/NAI-Level-1
 
-기능 안내서 PDF
-https://github.com/Charlotte004/NAI-Level-1/blob/main/docs/Features.pdf
+v1.7.8 그림 안내서 PDF
+https://github.com/Charlotte004/NAI-Level-1/blob/main/docs/Guide-v1.7.8.pdf
 
 ■ 주요 기능 소개
 
@@ -89,7 +89,7 @@ https://github.com/Charlotte004/NAI-Level-1/blob/main/docs/Features.pdf
 
 오늘과 이번 달에 몇 장을 생성했고, 어느 정도 사용했는지 확인할 수 있습니다. 이 기기에서 확인한 잔액 차이를 기준으로 집계하므로 실제 청구 금액과 다를 수 있습니다.
 
-표지는 소개용 AI 일러스트입니다. 첫 화면의 그림은 앱의 기본 예시이고, 비교와 비용 화면의 수치는 테스트용입니다.
+표지는 소개용 AI 일러스트입니다. 소개 이미지에는 이전 버전의 화면도 포함돼 있습니다. 첫 화면의 그림은 앱의 기본 예시이고, 비교와 비용 화면의 수치는 테스트용입니다.
 
 ■ 그 밖에도 이런 기능이 있습니다
 
@@ -115,13 +115,13 @@ https://github.com/Charlotte004/NAI-Level-1/blob/main/docs/Features.pdf
 NAI Level 1 다운로드 및 사용 설명서
 https://github.com/Charlotte004/NAI-Level-1
 
-v1.6.2 배포 안내
-https://github.com/Charlotte004/NAI-Level-1/releases/tag/v1.6.2
+v1.7.8 배포 안내
+https://github.com/Charlotte004/NAI-Level-1/releases/tag/v1.7.8
 
 - Windows 10·11 64비트 설치 파일
-https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.2-Setup.exe
+https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.7.8-Setup.exe
 - Android 8 이상 설치 파일
-https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.6.2-Android.apk
+https://github.com/Charlotte004/NAI-Level-1/raw/refs/heads/main/downloads/NAI-Level-1-v1.7.8-Android.apk
 
 ■ 사용 전 확인 사항
 
